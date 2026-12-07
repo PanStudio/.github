@@ -1,0 +1,19 @@
+name: Question
+description: Ask how to install or use a PanStudio project.
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: No question is too basic.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Version, how you installed it, and your operating system.
+      render: text
+    validations:
+      required: false

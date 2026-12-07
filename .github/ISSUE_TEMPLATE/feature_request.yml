@@ -1,0 +1,26 @@
+name: Feature request
+description: Propose a capability or a better workflow.
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What are you trying to do, and what is blocked or awkward today? Describe the problem before the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: shape
+    attributes:
+      label: Proposed shape
+      description: If you have an idea of the change, sketch it. Name the command, flag, setting or API if you have one.
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: How would we know it works?
+      description: Concrete checks a reviewer can apply.
+    validations:
+      required: false

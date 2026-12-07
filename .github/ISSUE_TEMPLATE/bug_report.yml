@@ -1,0 +1,34 @@
+name: Bug report
+description: Something went wrong. Tell us what you saw.
+title: "fix: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened
+      description: A few sentences are enough. Remove secrets, tokens and private paths before posting.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected
+      description: What you expected to happen instead.
+    validations:
+      required: false
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Commands, configuration or inputs that bring the problem back.
+    validations:
+      required: false
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Version of the tool, how you installed it, operating system, and the model or client you used if relevant.
+      render: text
+    validations:
+      required: false
