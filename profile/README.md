@@ -26,7 +26,7 @@ PanCode is source-available under the PanCode License 1.0.
 | [pancite](https://github.com/PanStudio/pancite) | Search scholarly sources, verify references and export citations with traceable evidence. |
 | [panwrite](https://github.com/PanStudio/panwrite) | Academic meta-prompting for coding agents, with citation-aware drafting and hallucination checks. |
 | [protoneo](https://github.com/PanStudio/protoneo) | Local-first panels of language models that review documents and weigh decisions with auditable evidence. |
-| [autotldr](https://github.com/PanStudio/autotldr) | Turns a file, folder or docs URL into a short brief whose claims link back to evidence. |
+| [pantldr](https://github.com/PanStudio/pantldr) | PanTLDR turns a file, folder or docs URL into a short brief whose claims link back to evidence. |
 | [panclip](https://github.com/PanStudio/panclip) | A clipboard for you and your coding agent, with semantic tagging and retrieval. |
 | [zulipchat-mcp](https://github.com/PanStudio/zulipchat-mcp) | An MCP server that connects AI agents to Zulip Chat. |
 
