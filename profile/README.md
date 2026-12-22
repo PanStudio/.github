@@ -1,5 +1,5 @@
 <h1 align="center">PanStudio</h1>
-<p align="center">Developer tools for working with AI models, built so you can check what they did.</p>
+<p align="center">Tools for coding agents and research, built so you can check what they did.</p>
 <p align="center"><a href="https://pancode.dev/">pancode.dev</a> · <a href="mailto:contact@pancode.dev">contact@pancode.dev</a></p>
 
 ## PanCode
@@ -18,17 +18,30 @@ Windows: `irm https://pancode.dev/install.ps1 | iex` · Other options: [install 
 
 PanCode is source-available under the PanCode License 1.0.
 
-## Also from PanStudio
+## Research and writing
 
 | Project | What it does |
 |---|---|
-| [keepindex](https://github.com/PanStudio/keepindex) | Private search on your computer. Your choice of AI. |
-| [pancite](https://github.com/PanStudio/pancite) | Search scholarly sources, verify references and export citations with traceable evidence. |
-| [panwrite](https://github.com/PanStudio/panwrite) | Academic meta-prompting for coding agents, with citation-aware drafting and hallucination checks. |
-| [protoneo](https://github.com/PanStudio/protoneo) | Local-first panels of language models that review documents and weigh decisions with auditable evidence. |
-| [pantldr](https://github.com/PanStudio/pantldr) | PanTLDR turns a file, folder or docs URL into a short brief whose claims link back to evidence. |
-| [panclip](https://github.com/PanStudio/panclip) | A clipboard for you and your coding agent, with semantic tagging and retrieval. |
-| [zulipchat-mcp](https://github.com/PanStudio/zulipchat-mcp) | An MCP server that connects AI agents to Zulip Chat. |
+| [PanWrite](https://github.com/PanStudio/panwrite) | Academic writing workflows for coding agents: papers, proposals, posters and presentations, with citation-aware drafting. |
+| [PanCite](https://github.com/PanStudio/pancite) | Search scholarly sources, verify references and export citations with traceable evidence. |
+| [ProtoNeo](https://github.com/PanStudio/protoneo) | Local-first panels of language models that review documents and weigh decisions with auditable evidence. |
+
+## Tools for any coding agent
+
+These work with Claude Code, Codex and PanCode.
+
+| Project | What it does |
+|---|---|
+| [PanTLDR](https://github.com/PanStudio/pantldr) | Turns a file, folder, archive or documentation URL into a short brief whose claims link back to their evidence. |
+| [PanClip](https://github.com/PanStudio/panclip) | A clipboard for you and your coding agent: save, tag and find snippets across sessions. |
+| [PanVoice](https://github.com/PanStudio/panvoice) | Call your coding agent from your phone, with speech running on your own hardware. |
+| [ZulipChat MCP](https://github.com/PanStudio/zulipchat-mcp) | Connects coding agents to Zulip Chat: read, search, send and summarize, with a read-only mode. |
+
+## Private search
+
+| Project | What it does |
+|---|---|
+| [KeepIndex](https://github.com/PanStudio/keepindex) | Search your folders, notes and the web from your own computer, with your choice of AI. |
 
 ## Contact
 
