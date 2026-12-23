@@ -1,6 +1,6 @@
-# Contributing to PanStudio projects
+# Contributing to Panmorphic projects
 
-Thank you for helping. This guide applies to every PanStudio repository that does not have its own `CONTRIBUTING.md`; where a repository has one, follow that instead.
+Thank you for helping. This guide applies to every Panmorphic repository that does not have its own `CONTRIBUTING.md`; where a repository has one, follow that instead.
 
 1. **Start with an issue** for anything larger than a typo, so we can agree on the shape before you write code.
 2. **Keep pull requests focused.** One change per pull request; split unrelated fixes.

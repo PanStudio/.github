@@ -1,4 +1,4 @@
-<h1 align="center">PanStudio</h1>
+<h1 align="center">Panmorphic</h1>
 <p align="center">Tools for coding agents and research, built so you can check what they did.</p>
 <p align="center"><a href="https://pancode.dev/">pancode.dev</a> · <a href="mailto:contact@pancode.dev">contact@pancode.dev</a></p>
 
@@ -14,7 +14,7 @@ curl -fsSL https://pancode.dev/install.sh | sh
 
 Windows: `irm https://pancode.dev/install.ps1 | iex` · Other options: [install docs](https://pancode.dev/docs.html)
 
-[Website](https://pancode.dev/) · [Docs](https://pancode.dev/docs.html) · [Tutorials](https://pancode.dev/learn.html) · [PanHub](https://pancode.dev/hub.html) · [Repository](https://github.com/PanStudio/pancode)
+[Website](https://pancode.dev/) · [Docs](https://pancode.dev/docs.html) · [Tutorials](https://pancode.dev/learn.html) · [PanHub](https://pancode.dev/hub.html) · [Repository](https://github.com/panmorphic/pancode)
 
 PanCode is source-available under the PanCode License 1.0.
 
@@ -22,9 +22,9 @@ PanCode is source-available under the PanCode License 1.0.
 
 | Project | What it does |
 |---|---|
-| [PanWrite](https://github.com/PanStudio/panwrite) | Academic writing workflows for coding agents: papers, proposals, posters and presentations, with citation-aware drafting. |
-| [PanCite](https://github.com/PanStudio/pancite) | Search scholarly sources, verify references and export citations with traceable evidence. |
-| [ProtoNeo](https://github.com/PanStudio/protoneo) | Local-first panels of language models that review documents and weigh decisions with auditable evidence. |
+| [PanWrite](https://github.com/panmorphic/panwrite) | Academic writing workflows for coding agents: papers, proposals, posters and presentations, with citation-aware drafting. |
+| [PanCite](https://github.com/panmorphic/pancite) | Search scholarly sources, verify references and export citations with traceable evidence. |
+| [ProtoNeo](https://github.com/panmorphic/protoneo) | Local-first panels of language models that review documents and weigh decisions with auditable evidence. |
 
 ## Tools for any coding agent
 
@@ -32,16 +32,16 @@ These work with Claude Code, Codex and PanCode.
 
 | Project | What it does |
 |---|---|
-| [PanTLDR](https://github.com/PanStudio/pantldr) | Turns a file, folder, archive or documentation URL into a short brief whose claims link back to their evidence. |
-| [PanClip](https://github.com/PanStudio/panclip) | A clipboard for you and your coding agent: save, tag and find snippets across sessions. |
-| [PanVoice](https://github.com/PanStudio/panvoice) | Call your coding agent from your phone, with speech running on your own hardware. |
-| [ZulipChat MCP](https://github.com/PanStudio/zulipchat-mcp) | Connects coding agents to Zulip Chat: read, search, send and summarize, with a read-only mode. |
+| [PanTLDR](https://github.com/panmorphic/pantldr) | Turns a file, folder, archive or documentation URL into a short brief whose claims link back to their evidence. |
+| [PanClip](https://github.com/panmorphic/panclip) | A clipboard for you and your coding agent: save, tag and find snippets across sessions. |
+| [PanVoice](https://github.com/panmorphic/panvoice) | Call your coding agent from your phone, with speech running on your own hardware. |
+| [ZulipChat MCP](https://github.com/panmorphic/zulipchat-mcp) | Connects coding agents to Zulip Chat: read, search, send and summarize, with a read-only mode. |
 
 ## Private search
 
 | Project | What it does |
 |---|---|
-| [KeepIndex](https://github.com/PanStudio/keepindex) | Search your folders, notes and the web from your own computer, with your choice of AI. |
+| [KeepIndex](https://github.com/panmorphic/keepindex) | Search your folders, notes and the web from your own computer, with your choice of AI. |
 
 ## Contact
 

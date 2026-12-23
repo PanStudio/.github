@@ -1,6 +1,6 @@
 # Code of Conduct
 
-PanStudio projects are developed and maintained by Anthony Kougkas. Everyone is welcome to ask a question, report a problem or propose a change, whatever their experience.
+Panmorphic projects are developed and maintained by Anthony Kougkas. Everyone is welcome to ask a question, report a problem or propose a change, whatever their experience.
 
 Expected behavior:
 
