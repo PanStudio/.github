@@ -1,5 +1,5 @@
 name: Question
-description: Ask how to install or use a PanStudio project.
+description: Ask how to install or use a Panmorphic project.
 labels: ["question"]
 body:
   - type: textarea

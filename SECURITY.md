@@ -1,6 +1,6 @@
 # Security policy
 
-This policy covers every repository in the PanStudio organization unless a repository has its own `SECURITY.md`.
+This policy covers every repository in the Panmorphic organization unless a repository has its own `SECURITY.md`.
 
 ## Reporting a vulnerability
 
