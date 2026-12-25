@@ -1,5 +1,5 @@
 <h1 align="center">Panmorphic</h1>
-<p align="center">Independent software by Anthony Kougkas.</p>
+<p align="center">An independent software company, founded by Anthony Kougkas.</p>
 <p align="center"><a href="https://panmorphic.io">panmorphic.io</a> · <a href="https://pancode.dev/">pancode.dev</a> · <a href="mailto:contact@panmorphic.io">contact@panmorphic.io</a></p>
 
 ## PanCode
