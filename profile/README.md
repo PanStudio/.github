@@ -1,20 +1,10 @@
 <h1 align="center">Panmorphic</h1>
-<p align="center">We shape software and AI to fit your company.</p>
+<p align="center">Independent software by Anthony Kougkas.</p>
 <p align="center"><a href="https://panmorphic.io">panmorphic.io</a> · <a href="https://pancode.dev/">pancode.dev</a> · <a href="mailto:contact@panmorphic.io">contact@panmorphic.io</a></p>
-
-## What we do
-
-- [AI consulting](https://panmorphic.io/ai-consulting): find out where AI would help your company, and where it would not.
-- [Custom software](https://panmorphic.io/custom-software): software built around the way your team already works.
-- [AI agents](https://panmorphic.io/ai-agents): agents that take on real tasks inside your tools, and show you what they did.
-
-The first call is free. We agree on the price before any work starts, and you own the code. We are based in Chicago and also work remotely.
-
-Below are the tools we make ourselves. You can read the code for all of them.
 
 ## PanCode
 
-A terminal coding agent for local and cloud models. Switch models mid-session, delegate work to other coding agents, and verify changes with your project's tests.
+A terminal coding agent for local and cloud models, in public beta (pre-1.0). Switch models mid-session, delegate work to other coding agents, and verify changes with your project's tests.
 
 <a href="https://pancode.dev/"><img src="https://pancode.dev/assets/social-card.png" alt="PanCode: every model, every agent, one session" width="640"></a>
 
@@ -55,4 +45,4 @@ These work with Claude Code, Codex and PanCode.
 
 ## Contact
 
-Work with us: contact@panmorphic.io · PanCode: contact@pancode.dev · Licensing: license@pancode.dev · Partnerships: partners@pancode.dev
+Questions about the software: contact@panmorphic.io · PanCode: contact@pancode.dev · Licensing: license@pancode.dev
